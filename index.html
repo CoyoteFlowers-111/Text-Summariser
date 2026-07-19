@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>AI Text Summarizer</title>
+<link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+<div class="container">
+  <h1>📝 AI Text Summarizer</h1>
+  <p class="subtitle">TextRank-style extractive summarization — pulls out the most important sentences, no external AI model calls.</p>
+
+  <textarea id="text-input" rows="10" placeholder="Paste an article, essay, or any long text here..."></textarea>
+
+  <div class="controls">
+    <label for="sentence-count">Summary length:</label>
+    <select id="sentence-count">
+      <option value="2">2 sentences</option>
+      <option value="3" selected>3 sentences</option>
+      <option value="5">5 sentences</option>
+      <option value="8">8 sentences</option>
+    </select>
+    <button id="summarize-btn">Summarize</button>
+  </div>
+
+  <div id="result"></div>
+</div>
+
+<script src="{{ url_for('static', filename='app.js') }}"></script>
+</body>
+</html>
